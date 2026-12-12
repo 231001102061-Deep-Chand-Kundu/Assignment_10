@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import "./app.css";
+
 import "./App.css";
 
 const API_KEY = "3c76347e";
